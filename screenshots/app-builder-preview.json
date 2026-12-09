@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Evaluación técnica operativa · Villazon SAS",
+      "hasCanvas": false,
+      "bodyTextLen": 7130,
+      "bodyTextHash": "88e29587bb46507ea8cb5672e225b231cb7f433a3986fb0df43bf9b4d0cbbbee",
+      "bodyTextPrefix": "Nueva Ejemplo Archivo (0) Imprimir Guardar VILLAZON SAS Evaluaci",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Evaluación técnica operativa · Villazon SAS",
+      "hasCanvas": false,
+      "bodyTextLen": 6848,
+      "bodyTextHash": "552501937e8454ee20713ce56eeb9fc2f1a289013c75bb7ac3081c6f0f81c323",
+      "bodyTextPrefix": "Nueva Ejemplo Archivo (0) Imprimir Guardar VILLAZON SAS Evaluaci",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
