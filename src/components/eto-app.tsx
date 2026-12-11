@@ -363,19 +363,19 @@ export function EtoApp() {
                     className={inputClass(false)}
                   />
                 </Field>
-                <Field label="Finca" missing={gapsOpen && !draft.header.finca.trim()}>
+                <Field label="Lugar de trabajo" missing={gapsOpen && !draft.header.finca.trim()}>
                   <input
                     value={draft.header.finca}
                     onChange={(event) => patchHeader("finca", event.target.value)}
-                    placeholder="Nombre de la finca"
+                    placeholder="Nombre del lugar de trabajo"
                     className={inputClass(gapsOpen && !draft.header.finca.trim())}
                   />
                 </Field>
-                <Field label="Lote o frente">
+                <Field label="Área específica">
                   <input
                     value={draft.header.lote}
                     onChange={(event) => patchHeader("lote", event.target.value)}
-                    placeholder="Lote, canal o calle"
+                    placeholder="Área, zona o frente"
                     className={inputClass(false)}
                   />
                 </Field>
@@ -721,7 +721,7 @@ export function EtoApp() {
                   Villazon SAS · Formato ETO-GDA-01 · Evaluación técnica operativa de guadañadora
                 </p>
                 <p className="no-print text-sm text-muted">
-                  Lo guardado queda en este navegador. Imprima si necesita dejar el registro en la finca.
+                  Lo guardado queda en este navegador. Imprima si necesita dejar el registro en el lugar de trabajo.
                 </p>
               </section>
             </div>
@@ -1024,7 +1024,7 @@ function Archive({
         <input
           value={query}
           onChange={(event) => onQuery(event.target.value)}
-          placeholder="Buscar por operario, finca o folio"
+          placeholder="Buscar por operario, lugar de trabajo o folio"
           className={inputClass(false)}
         />
         {records.length === 0 ? (
@@ -1053,7 +1053,7 @@ function Archive({
                     <span className="mt-1 block font-medium">{record.draft.header.operario || "Sin operario"}</span>
                     <span className="block text-sm text-muted">
                       {[record.draft.header.finca, record.draft.header.lote].filter(Boolean).join(" · ") ||
-                        "Sin finca"}
+                        "Sin lugar de trabajo"}
                     </span>
                     <span className="mt-1 flex flex-wrap items-center gap-2 text-sm text-muted">
                       <span>

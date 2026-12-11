@@ -534,7 +534,7 @@ export function exampleDraft(): Draft {
 export function missingToSave(draft: Draft, report: ScoreReport) {
   const gaps: string[] = [];
   if (!draft.header.fecha) gaps.push("Fecha de la evaluación");
-  if (!draft.header.finca.trim()) gaps.push("Finca");
+  if (!draft.header.finca.trim()) gaps.push("Lugar de trabajo");
   if (!draft.header.operario.trim()) gaps.push("Nombre del operario");
   if (!draft.header.evaluador.trim()) gaps.push("Nombre de quien evalúa");
   if (!draft.header.elemento) gaps.push("Elemento de corte");
